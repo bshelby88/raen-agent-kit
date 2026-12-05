@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-05T01:43:05.657825Z",
+  "endpoints": [
+    {
+      "endpoint": "gateway:raen_law_lookup",
+      "url": "https://raen-mcp-gateway.fly.dev/mcp",
+      "ok": true,
+      "price_usdc": 0.005,
+      "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "failed": []
+    },
+    {
+      "endpoint": "gateway:raen_ticker_analysis",
+      "url": "https://raen-mcp-gateway.fly.dev/mcp",
+      "ok": true,
+      "price_usdc": 0.001,
+      "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "failed": []
+    },
+    {
+      "endpoint": "gateway:raen_dispute_letter",
+      "url": "https://raen-mcp-gateway.fly.dev/mcp",
+      "ok": true,
+      "price_usdc": 0.01,
+      "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "failed": []
+    },
+    {
+      "endpoint": "gateway:raen_image_generate",
+      "url": "https://raen-mcp-gateway.fly.dev/mcp",
+      "ok": true,
+      "price_usdc": 0.01,
+      "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "failed": []
+    },
+    {
+      "endpoint": "gateway:raen_contract_analysis",
+      "url": "https://raen-mcp-gateway.fly.dev/mcp",
+      "ok": true,
+      "price_usdc": 0.005,
+      "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "failed": []
+    },
+    {
+      "endpoint": "royal-ruby:/api/law-lookup",
+      "url": "https://royal-ruby-x402.fly.dev/api/law-lookup",
+      "ok": true,
+      "price_usdc": 0.005,
+      "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "failed": []
+    },
+    {
+      "endpoint": "contract-eye:/api/analyze",
+      "url": "https://contract-eye-x402.fly.dev/api/analyze",
+      "ok": true,
+      "price_usdc": 0.005,
+      "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "failed": []
+    },
+    {
+      "endpoint": "nanobanana:/api/generate-image",
+      "url": "https://nanobanana-x402.fly.dev/api/generate-image",
+      "ok": true,
+      "price_usdc": 0.01,
+      "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "failed": []
+    },
+    {
+      "endpoint": "sentry-forge:/api/dispute-pack",
+      "url": "https://sentry-forge-x402.fly.dev/api/dispute-pack",
+      "ok": true,
+      "price_usdc": 5.0,
+      "payTo": "0x9b8a27e03ceba490953cda8ab1291c0e13baf72f",
+      "failed": []
+    }
+  ]
+}
